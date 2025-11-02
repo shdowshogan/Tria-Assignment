@@ -1,0 +1,77 @@
+.import-section {
+  margin: 0;
+}
+
+.dropzone {
+  background: var(--card-bg);
+  border: 3px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.dropzone:hover {
+  border-color: var(--accent-primary);
+  background: var(--card-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.dropzone.dragging {
+  border-color: var(--accent-primary);
+  background: var(--bg-tertiary);
+  box-shadow: var(--shadow-lg), 0 0 0 4px rgba(167, 139, 250, 0.1);
+  transform: scale(1.02);
+}
+
+.dropzone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.dropzone-icon {
+  font-size: 3rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.dropzone-text {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0;
+  max-width: 400px;
+}
+
+.import-status {
+  margin: 8px 0 0;
+  padding: 8px 16px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  animation: slideUp 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  .dropzone {
+    padding: 24px 16px;
+  }
+  
+  .dropzone-icon {
+    font-size: 2.5rem;
+  }
+  
+  .dropzone-text {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,69 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Arjun Mehta
+TEL;TYPE=CELL:+91 98765 43210
+EMAIL:arjun.mehta@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Priya Nair
+TEL;TYPE=CELL:+91 98231 45678
+EMAIL:priya.nair@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Karan Deshmukh
+TEL;TYPE=CELL:+91 99888 77665
+EMAIL:karan.deshmukh@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Isha Reddy
+TEL;TYPE=CELL:+91 97979 34567
+EMAIL:isha.reddy@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Rahul Verma
+TEL;TYPE=CELL:+91 91234 56789
+EMAIL:rahul.verma@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Simran Kaur
+TEL;TYPE=CELL:+91 99877 66554
+EMAIL:simran.kaur@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Rohit Chatterjee
+TEL;TYPE=CELL:+91 90123 78945
+EMAIL:rohit.chatterjee@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Aditi Shah
+TEL;TYPE=CELL:+91 96543 21987
+EMAIL:aditi.shah@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Vikram Joshi
+TEL;TYPE=CELL:+91 97777 11223
+EMAIL:vikram.joshi@example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Neha Kulkarni
+TEL;TYPE=CELL:+91 98866 55443
+EMAIL:neha.kulkarni@example.com
+END:VCARD

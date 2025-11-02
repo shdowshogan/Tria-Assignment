@@ -1,0 +1,109 @@
+.filter-bar {
+  background: var(--card-bg);
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-tertiary);
+  transform: translateY(-1px);
+}
+
+.filter-btn.active {
+  background: var(--accent-gradient);
+  border-color: var(--accent-primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(167, 139, 250, 0.3);
+}
+
+.filter-icon {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.filter-label {
+  white-space: nowrap;
+}
+
+.filter-count {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-width: 24px;
+  text-align: center;
+}
+
+.filter-btn:not(.active) .filter-count {
+  background: var(--bg-tertiary);
+  color: var(--accent-primary);
+}
+
+.filter-divider {
+  width: 2px;
+  height: 30px;
+  background: var(--border);
+  margin: 0 4px;
+}
+
+.manage-groups-btn {
+  margin-left: auto;
+  background: var(--bg-tertiary);
+  border-color: var(--accent-secondary);
+}
+
+.manage-groups-btn:hover {
+  background: linear-gradient(135deg, rgba(167, 139, 250, 0.15) 0%, rgba(196, 181, 253, 0.1) 100%);
+}
+
+@media (max-width: 768px) {
+  .filter-buttons {
+    gap: 8px;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .filter-label {
+    display: none;
+  }
+
+  .filter-btn.active .filter-label,
+  .manage-groups-btn .filter-label {
+    display: inline;
+  }
+
+  .manage-groups-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+}
